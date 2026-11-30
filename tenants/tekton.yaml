@@ -1,0 +1,6 @@
+apiVersion: capsule.clastix.io/v1beta2
+kind: Tenant
+metadata:
+  name: tekton
+  labels:
+    platform.nguiland.org/ssh-credentials: "true"
