@@ -5,3 +5,4 @@ metadata:
   labels:
     platform.nguiland.org/build-trigger: "true"
     platform.nguiland.org/ssh-credentials: "true"
+    platform.nguiland.org/tekton: "true"
