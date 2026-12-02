@@ -5,3 +5,4 @@ resources:
   - maven.yaml
   - ostock.yaml
   - tekton
+  - platform.yaml
