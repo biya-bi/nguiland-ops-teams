@@ -7,3 +7,4 @@ metadata:
     platform.nguiland.org/sops-age: "true"
     platform.nguiland.org/ssh-credentials: "true"
     platform.nguiland.org/tekton: "true"
+    platform.nguiland.org/oci-registry: "true"

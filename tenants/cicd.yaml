@@ -8,3 +8,4 @@ metadata:
     platform.nguiland.org/env-settings: "true"
     platform.nguiland.org/maven-settings: "true"
     platform.nguiland.org/ssh-credentials: "true"
+    platform.nguiland.org/oci-registry: "true"
